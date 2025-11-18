@@ -47,7 +47,7 @@ class ISCAR_LD_Ajax_Handler {
             
             wp_send_json_success( array(
                 'message' => __( 'Lesson marked as complete!', 'iscar-learndash' ),
-                'progress' => $progress['percentage']
+                'progress' => isset( $progress['percentage'] ) ? $progress['percentage'] : 0
             ));
         } else {
             wp_send_json_error( array( 'message' => __( 'Failed to mark lesson as complete', 'iscar-learndash' ) ) );
@@ -74,9 +74,9 @@ class ISCAR_LD_Ajax_Handler {
         ));
         
         wp_send_json_success( array(
-            'progress' => $progress['percentage'],
-            'completed' => $progress['completed'],
-            'total' => $progress['total']
+            'progress' => isset( $progress['percentage'] ) ? $progress['percentage'] : 0,
+            'completed' => isset( $progress['completed'] ) ? $progress['completed'] : 0,
+            'total' => isset( $progress['total'] ) ? $progress['total'] : 0
         ));
     }
 }

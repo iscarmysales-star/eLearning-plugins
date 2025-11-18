@@ -57,7 +57,7 @@ class ISCAR_LD_Progress_Tracker {
             'array' => true
         ));
         
-        if ( isset( $progress['percentage'] ) && $progress['percentage'] == 100 ) {
+        if ( isset( $progress['percentage'] ) && intval( $progress['percentage'] ) === 100 ) {
             // Course completed!
             do_action( 'iscar_course_completed', $user_id, $course_id );
             

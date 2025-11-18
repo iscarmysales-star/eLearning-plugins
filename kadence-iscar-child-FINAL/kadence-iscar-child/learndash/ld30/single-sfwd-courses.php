@@ -81,7 +81,7 @@ if ( $is_complete ) {
             <?php endif; ?>
             
             <div class="course-description">
-                <?php echo get_the_excerpt(); ?>
+                <?php echo wp_kses_post( get_the_excerpt() ); ?>
             </div>
             
             <div class="course-stats">
@@ -140,7 +140,7 @@ if ( $is_complete ) {
                 </div>
 
                 <div style="font-size: 14px; color: #6B7280;">
-                    <strong>Last activity:</strong> <?php echo learndash_user_group_enrolled_to_course_from( $user_id, $course_id, get_current_blog_id(), 'F j, Y g:i a' ); ?>
+                    <strong>Last activity:</strong> <?php echo esc_html( learndash_user_group_enrolled_to_course_from( $user_id, $course_id, get_current_blog_id(), 'F j, Y g:i a' ) ); ?>
                 </div>
 
                 <!-- Certificate Download Button -->
@@ -348,7 +348,7 @@ if ( $is_complete ) {
                             <span>👥</span>
                             <span>Students</span>
                         </span>
-                        <span class="feature-value"><?php echo learndash_course_enrolled_users_count( $course_id ); ?></span>
+                        <span class="feature-value"><?php echo intval( learndash_course_enrolled_users_count( $course_id ) ); ?></span>
                     </li>
                     <li>
                         <span class="feature-label">

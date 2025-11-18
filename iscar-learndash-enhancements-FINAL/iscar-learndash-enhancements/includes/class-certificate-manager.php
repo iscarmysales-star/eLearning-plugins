@@ -49,6 +49,6 @@ class ISCAR_LD_Certificate_Manager {
             'array' => true
         ));
         
-        return ( isset( $progress['percentage'] ) && $progress['percentage'] == 100 );
+        return ( isset( $progress['percentage'] ) && intval( $progress['percentage'] ) === 100 );
     }
 }
