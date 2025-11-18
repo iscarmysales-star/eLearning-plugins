@@ -828,16 +828,23 @@ Text Domain: kadence-iscar-child
    RESPONSIVE STYLES
    =================================== */
 
+/* Large Tablets and Small Desktops */
 @media (max-width: 1024px) {
     .main-content {
         grid-template-columns: 1fr;
     }
-    
+
     .sidebar {
         order: 2;
     }
+
+    /* Adjust sidebar card for better tablet display */
+    .sidebar-card {
+        padding: 25px;
+    }
 }
 
+/* Tablets */
 @media (max-width: 968px) {
     .lesson-layout {
         grid-template-columns: 1fr;
@@ -879,28 +886,466 @@ Text Domain: kadence-iscar-child
         width: 100%;
         justify-content: center;
     }
+
+    /* Improve touch targets for tablets */
+    .topic-item {
+        padding: 15px 20px 15px 45px;
+        min-height: 48px;
+    }
+
+    .module-header-sidebar {
+        padding: 20px;
+        min-height: 60px;
+    }
 }
 
+/* Mobile Devices */
 @media (max-width: 768px) {
+    /* Course Header */
     .course-title {
         font-size: 32px;
+        line-height: 1.2;
     }
-    
+
+    .course-description {
+        font-size: 18px;
+    }
+
     .course-header {
         padding: 40px 20px;
     }
-    
-    .content-section {
-        padding: 25px;
+
+    .course-stats {
+        gap: 20px;
     }
-    
-    .module-header {
+
+    .stat-item {
+        font-size: 15px;
+    }
+
+    /* Progress Section */
+    .progress-section {
+        margin: -30px auto 0;
+        padding: 0 15px;
+    }
+
+    .progress-card {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    /* Certificate Button - Full Width on Mobile */
+    .certificate-button {
+        width: 100%;
+        justify-content: center;
+        padding: 16px 24px;
+        min-height: 48px;
+    }
+
+    /* Main Content */
+    .main-content {
+        margin: 30px auto;
+        padding: 0 15px;
+    }
+
+    .content-section {
         padding: 20px;
     }
-    
+
+    .content-title {
+        font-size: 26px;
+    }
+
+    /* Module Cards */
+    .module-header {
+        padding: 18px;
+        flex-wrap: wrap;
+    }
+
     .module-number {
         width: 40px;
         height: 40px;
         font-size: 18px;
+    }
+
+    .module-info h4 {
+        font-size: 18px;
+    }
+
+    .module-info p {
+        font-size: 13px;
+    }
+
+    /* Lesson Items */
+    .lesson-item {
+        padding: 15px 20px 15px 60px;
+        min-height: 48px;
+    }
+
+    .lesson-item.clickable:hover {
+        padding-left: 65px;
+    }
+
+    /* Sidebar */
+    .sidebar-card {
+        padding: 20px;
+    }
+
+    .sidebar-card h3 {
+        font-size: 18px;
+    }
+
+    /* Expand All Button */
+    .expand-all-btn {
+        padding: 12px 20px;
+        font-size: 13px;
+        min-height: 44px;
+    }
+
+    /* Lesson Page */
+    .lesson-header {
+        padding: 30px 20px 25px;
+    }
+
+    .lesson-body {
+        padding: 30px 20px;
+    }
+
+    .breadcrumb {
+        padding: 15px 20px;
+    }
+
+    .lesson-footer {
+        padding: 20px;
+    }
+
+    /* Navigation Buttons - Better Touch Targets */
+    .nav-btn {
+        padding: 16px 24px;
+        min-height: 48px;
+        font-size: 16px;
+    }
+
+    .mark-complete-btn {
+        padding: 16px 24px;
+        min-height: 48px;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 576px) {
+    /* Course Header */
+    .course-title {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .course-description {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .course-header {
+        padding: 30px 15px;
+    }
+
+    .course-stats {
+        gap: 15px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .stat-item {
+        font-size: 14px;
+    }
+
+    /* Progress Section */
+    .progress-section {
+        margin: -25px auto 0;
+        padding: 0 10px;
+    }
+
+    .progress-card {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    /* Certificate Button */
+    .certificate-button {
+        padding: 14px 20px;
+        font-size: 15px;
+    }
+
+    .certificate-icon {
+        font-size: 20px;
+    }
+
+    .certificate-label {
+        font-size: 11px;
+    }
+
+    .certificate-title {
+        font-size: 15px;
+    }
+
+    /* Main Content */
+    .main-content {
+        margin: 20px auto;
+        padding: 0 10px;
+        gap: 20px;
+    }
+
+    .content-section {
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    .content-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .content-title {
+        font-size: 22px;
+    }
+
+    /* Expand All Button - Full Width */
+    .expand-all-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 20px;
+    }
+
+    /* Module Cards */
+    .modules-list {
+        gap: 15px;
+    }
+
+    .module-card {
+        border-radius: 8px;
+    }
+
+    .module-header {
+        padding: 15px;
+    }
+
+    .module-title-area {
+        gap: 12px;
+    }
+
+    .module-number {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+
+    .module-info h4 {
+        font-size: 16px;
+    }
+
+    .module-info p {
+        font-size: 12px;
+    }
+
+    .expand-icon {
+        font-size: 18px;
+    }
+
+    /* Lesson Items */
+    .lesson-item {
+        padding: 12px 15px 12px 50px;
+        min-height: 52px;
+    }
+
+    .lesson-item.clickable:hover {
+        padding-left: 55px;
+    }
+
+    .lesson-icon {
+        font-size: 16px;
+    }
+
+    .lesson-name {
+        font-size: 14px;
+    }
+
+    .lesson-duration {
+        font-size: 13px;
+    }
+
+    /* Sidebar */
+    .sidebar-card {
+        padding: 15px;
+    }
+
+    .sidebar-card h3 {
+        font-size: 17px;
+        margin-bottom: 15px;
+    }
+
+    .feature-list li {
+        padding: 10px 0;
+        font-size: 14px;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    /* Lesson Page */
+    .lesson-title {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .lesson-header {
+        padding: 25px 15px 20px;
+    }
+
+    .lesson-meta {
+        gap: 20px;
+    }
+
+    .meta-item {
+        font-size: 13px;
+    }
+
+    .lesson-body {
+        padding: 25px 15px;
+    }
+
+    .lesson-body h2 {
+        font-size: 22px;
+        margin: 30px 0 15px 0;
+    }
+
+    .lesson-body p,
+    .lesson-body li {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .breadcrumb {
+        padding: 12px 15px;
+    }
+
+    .breadcrumb-items {
+        font-size: 13px;
+        flex-wrap: wrap;
+    }
+
+    .lesson-footer {
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    /* Course Sidebar Navigation */
+    .sidebar-header {
+        padding: 20px 15px;
+    }
+
+    .course-title-sidebar {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .progress-text {
+        font-size: 12px;
+    }
+
+    .certificate-section {
+        padding: 12px 15px;
+    }
+
+    .certificate-locked .text {
+        font-size: 11px;
+    }
+
+    .certificate-locked .text strong {
+        font-size: 12px;
+    }
+
+    /* Module Navigation in Sidebar */
+    .module-header-sidebar {
+        padding: 16px 15px;
+        min-height: 56px;
+    }
+
+    .module-name {
+        font-size: 14px;
+    }
+
+    .module-meta {
+        font-size: 11px;
+    }
+
+    /* Topic Navigation - Better Touch Targets */
+    .topic-item {
+        padding: 14px 15px 14px 40px;
+        min-height: 52px;
+    }
+
+    .topic-name {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .topic-status {
+        font-size: 13px;
+        width: 18px;
+    }
+
+    /* Navigation Buttons */
+    .nav-btn {
+        padding: 16px 20px;
+        min-height: 52px;
+        font-size: 15px;
+    }
+
+    .mark-complete-btn {
+        padding: 16px 20px;
+        min-height: 52px;
+        font-size: 15px;
+    }
+}
+
+/* Extra Small Mobile Devices */
+@media (max-width: 480px) {
+    /* Further optimize for very small screens */
+    .course-title {
+        font-size: 24px;
+    }
+
+    .course-description {
+        font-size: 15px;
+    }
+
+    .content-title {
+        font-size: 20px;
+    }
+
+    .lesson-title {
+        font-size: 22px;
+    }
+
+    .module-number {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .module-info h4 {
+        font-size: 15px;
+    }
+
+    /* Ensure all interactive elements meet minimum touch target */
+    .topic-item,
+    .lesson-item,
+    .nav-btn,
+    .mark-complete-btn,
+    .expand-all-btn,
+    .certificate-button,
+    .module-header-sidebar {
+        min-height: 44px;
     }
 }
